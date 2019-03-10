@@ -1,0 +1,57 @@
+# CMHealthCheck Revision History
+
+## 1.0.8 - 2019.03.09
+
+* Combined ```Export-CMHealthCheck``` and ```Export-CMHealthCheckHTML``` into ```Export-CMHealthReport```
+* Added ```-AutoConfig``` switch parameter to support reusable custom input from _$env:USERPROFILE\documents\cmhealthconfig.txt_
+* Added more inventory groups:
+  * Local Groups with members listing
+  * Local Users
+  * Discovery Methods
+  * Site Boundaries
+  * Boundary Groups
+  * Software Deployment items summary (apps, packages, os images, boot images, task sequences, etc.)
+* Added Used bytes and Used percent to Logical Disks summary
+* Added SQL Memory allocation (max and percent allocation of total physical)
+* Fixed Word body text style default from "No Spacing" to "Normal"
+* Updated help content and markdown help files
+* Bug fixes
+
+## 1.0.7 - 2019.02.18
+
+* Added Get-CMHealthCheckSummary function as a prototype
+* Bug fixes
+* Markdown help updates
+
+## 1.0.6 - 2019.02.18
+
+* Updated SCCM and SQL Server build number reference tables
+* Bug fixes
+
+## 1.0.5 - 2018.10.09
+
+* Added Export-CMHealthCheckHTML
+
+## 1.0.4 - 2018.02.06
+
+* Updated SCCM and SQL Server build number reference tables
+* Bug fixes
+
+## 1.0.3 - 2017.12.04
+
+* Updated SCCM and SQL Server build number reference tables
+* Updated help content
+* Bug fixes
+
+## 1.0.2 - 2017.11.18
+
+* Bug fixes
+
+## 1.0.1 - 2017.11.18
+
+* Improved exception handling and output clarification
+* Bug fixes
+
+## 1.0.0 - 2017.10.27
+
+* Initial release as a module
