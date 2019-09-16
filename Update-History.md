@@ -1,5 +1,14 @@
 # CMHealthCheck Revision History
 
+## 1.0.10 - 2019.09.16
+
+* Downgraded the minimum PowerShell version from 5.1 to 4.0 after testing on Windows Server 2012 R2
+* Added more error number look-ups via a new external table file
+* Fixed hard-coded database name references in the Get-CMHealthCheck sub-functions
+* Added a check for PowerShell version lower than 5.1 to warn about manual installation of dbatools
+
+## 1.0.9 - eh
+
 ## 1.0.8 - 2019.03.09
 
 * Combined ```Export-CMHealthCheck``` and ```Export-CMHealthCheckHTML``` into ```Export-CMHealthReport```
