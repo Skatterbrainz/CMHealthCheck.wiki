@@ -1,5 +1,13 @@
 # CMHealthCheck Revision History
 
+## 1.0.11 - 2019.10.03
+
+* New function "Invoke-CMHealthCheck" to combine Get- and Export- into one steroid-smoking, gluten-free land mine
+* Bug fixes in the error lookup table
+* Bug fixes in the Export-CMHealthCheck function and dependent functions
+* Updated 'ocean.css' CSS stylesheet
+* Report format cleanups
+
 ## 1.0.10 - 2019.09.16
 
 * Downgraded the minimum PowerShell version from 5.1 to 4.0 after testing on Windows Server 2012 R2
