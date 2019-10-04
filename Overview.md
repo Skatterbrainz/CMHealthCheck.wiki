@@ -10,9 +10,12 @@ The collection and reporting process can be run as a single process, or as separ
 
 1. Collect the data using ```Get-CMHealthCheck```
 2. If choosing to publish the report in Microsoft Word format:
-  a. From a computer which has a supported version of Office, run ```Export-CMHealthReport -ReportType Word```
+
+   * Log onto a computer which has a supported version of Microsoft Office
+   * Run ```Export-CMHealthReport -ReportType Word```
+
 3. If choosing to publish the report in HTML format:
-  a. From any computer, run ```Export-CMHealthReport -ReportType HTML```
+   * From any computer, run ```Export-CMHealthReport -ReportType HTML```
 
 ## Reporting Options
 
