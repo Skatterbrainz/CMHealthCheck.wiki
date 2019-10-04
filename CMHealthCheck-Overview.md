@@ -1,6 +1,6 @@
 # Overview
 
-## Process
+## Usage and Syntax
 
 ### Option 1 - Run on a Site System Server
 
@@ -13,8 +13,8 @@
 
 ## Report Options
 
+The *Invoke-CMHealthCheck* function exports to an HTML document.
 The *Export-CMHealthCheck* function exports to Microsoft Word.
-
 The *Export-CMHealthCheck* function exports to an HTML document.
 
 ## Outputs and Logging
@@ -31,3 +31,7 @@ Beneath the folder YYYY-MM-DD (ex. 2019-03-06) will be sub-folders for each site
 * 2019-10-03\cm01.contoso.local
 
 When the query process is complete, the Export-CMHealthCheck (or Export-CMHealthCheckHTML) function will refer to the site-system folder using the -ReportFolder parameter.
+
+## More Information
+
+* Refer to the [Docs](/docs/) markdown documents or use the Get-Help function, to view detailed examples.
