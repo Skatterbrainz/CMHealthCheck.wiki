@@ -1,5 +1,9 @@
 # CMHealthCheck Revision History
 
+## 1.0.12 - 2019.10.03
+
+* Fixed bugs I created in 1.0.11 and some leftover bugs from 1.0.9
+
 ## 1.0.11 - 2019.10.03
 
 * New function "Invoke-CMHealthCheck" to combine Get- and Export- into one steroid-smoking, gluten-free land mine
