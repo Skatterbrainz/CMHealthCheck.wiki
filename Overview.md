@@ -1,17 +1,20 @@
-# Overview
+# Usage and Syntax
 
-## Usage and Syntax
+The collection and reporting process can be run as a single process, or as separate processes, to suit the constraints of various environments.
 
-### Option 1 - Run on a Site System Server
+## Option 1 - Run as a Single Process (collection and reporting)
 
 1. Run Invoke-CMHealthCheck to gather and produce an HTML report
 
-### Option 2 - Run on a Workstation (or non-Site System server)
+## Option 2 - Run as Separate Processes (collection, then reporting)
 
-1. Run Get-CMHealthCheck
-2. Run Export-CMHealthCheck (or Export-CMHealthCheckHTML)
+1. Collect the data using ```Get-CMHealthCheck```
+2. If choosing to publish the report in Microsoft Word format:
+  a. From a computer which has a supported version of Office, run ```Export-CMHealthReport -ReportType Word```
+3. If choosing to publish the report in HTML format:
+  a. From any computer, run ```Export-CMHealthReport -ReportType HTML```
 
-## Report Options
+## Reporting Options
 
 The *Invoke-CMHealthCheck* function exports to an HTML document.
 The *Export-CMHealthCheck* function exports to Microsoft Word.
