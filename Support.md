@@ -1,0 +1,1 @@
+To report bugs or errors, feature requests, please use the [Issues](/Skatterbrainz/CMHealthCheck/issues) link above.  I will respond as soon as possible, however, I do have a day job, a family, 2 dogs, a very old cat, and a fridge full of beer. I may be delayed.
