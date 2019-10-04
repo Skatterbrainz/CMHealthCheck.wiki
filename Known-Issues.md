@@ -1,0 +1,3 @@
+* Anti-Virus and Endpoint Protection services may interfere with the data collection process.  Pay attention to scan exclusion rules when choosing where to collect data files (the default is %userprofile%\documents).
+* Executing the data collection with a user account which does not have the required permissions to ConfigMgr, SQL Server and the host Windows Server site systems, may cause the collection process to fail or render incomplete data.
+* This has not been fully tested with PowerShell Core or PowerShell 7
