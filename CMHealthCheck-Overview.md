@@ -34,4 +34,4 @@ When the query process is complete, the Export-CMHealthCheck (or Export-CMHealth
 
 ## More Information
 
-* Refer to the [Docs](/docs/) markdown documents or use the Get-Help function, to view detailed examples.
+* Refer to the [Docs](/Skatterbrainz/CMHealthCheck/tree/master/Docs) markdown documents or use the Get-Help function, to view detailed examples.
