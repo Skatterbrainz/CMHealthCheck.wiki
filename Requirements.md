@@ -1,5 +1,3 @@
-## Requirements
-
 * The user must have FULL ADMINISTRATOR access to:
   * The ConfigMgr site (CAS or Primary)
   * The Windows Server hosts for all site systems
