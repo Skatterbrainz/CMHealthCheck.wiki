@@ -23,3 +23,7 @@ Get-Help Invoke-CMHealthCheck -Full
 ## Removal and Cleanup
 
 * To remove CMHealthCheck module and related files, use the ```Remove-Module``` or ```Uninstall-Module``` cmdlets.
+
+## Usage and Examples
+
+* Use ```Get-Help <command> -Detailed``` or view the [Online Documentation](https://github.com/Skatterbrainz/CMHealthCheck/tree/master/Docs)
