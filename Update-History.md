@@ -1,5 +1,10 @@
 # CMHealthCheck Revision History
 
+## 1.0.14 - 2019.12.01
+
+* Fixed mismatch parameters from Invoke-CMHealthCheck to Export-CMHealthReport to Export-CMHealthCheck
+* Changed default ReportType from "Word" to "HTML"
+
 ## 1.0.12 - 2019.10.03
 
 * Fixed bugs I created in 1.0.11 and some leftover bugs from 1.0.9
