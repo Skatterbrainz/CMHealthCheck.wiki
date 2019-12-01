@@ -1,5 +1,15 @@
 # CMHealthCheck Revision History
 
+## 1.0.15 - 2019.12.01
+
+* Performance tuning throughout scripts
+* Updated CM references to MECM for export report titles
+* Updated CM build numbers table
+* Fixed bugs with export-cmhealthcheckhtml transcript handling
+* Added type checking and param validation where missing
+* Tested with Azure Automation Runbook using Hybrid Worker
+* Confirmed on Windows Server 2019, SQL Server 2017 and MEMCM 1911
+
 ## 1.0.14 - 2019.12.01
 
 * Fixed mismatch parameters from Invoke-CMHealthCheck to Export-CMHealthReport to Export-CMHealthCheck
