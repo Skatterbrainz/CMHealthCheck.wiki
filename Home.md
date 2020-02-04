@@ -20,7 +20,7 @@ Get-Command -Module CMHealthCheck
 Get-Help Invoke-CMHealthCheck -Full
 ```
 
-* For offline installation, refer to Manual Installation.
+* For offline installation, refer to [Manual Installation](https://github.com/Skatterbrainz/CMHealthCheck/wiki/5.-Manual-Installation).
 
 ## Removal and Cleanup
 
