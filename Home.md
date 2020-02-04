@@ -20,6 +20,8 @@ Get-Command -Module CMHealthCheck
 Get-Help Invoke-CMHealthCheck -Full
 ```
 
+* For offline installation, refer to Manual Installation.
+
 ## Removal and Cleanup
 
 * To remove CMHealthCheck module and related files, use the ```Remove-Module``` or ```Uninstall-Module``` cmdlets.
